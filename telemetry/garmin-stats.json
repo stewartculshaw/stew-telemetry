@@ -78,6 +78,11 @@
       {
         "date": "2026-12-07",
         "active": false,
+        "isToday": false
+      },
+      {
+        "date": "2026-12-08",
+        "active": false,
         "isToday": true
       }
     ],
@@ -85,7 +90,7 @@
       "activityId": "25005257699",
       "name": "Wigan Run",
       "type": "Running",
-      "relativeDate": "29 days ago",
+      "relativeDate": "30 days ago",
       "distanceMiles": 2.1,
       "pace": "9'05\"",
       "duration": "18:44",
@@ -93,10 +98,10 @@
     }
   },
   "walks": {
-    "streakDays": 0,
-    "weeklyMiles": 0.0,
+    "streakDays": 1,
+    "weeklyMiles": 4.3,
     "weeklyTarget": 20.0,
-    "weeklyPct": 0,
+    "weeklyPct": 21,
     "streakMatrix": [
       {
         "date": "2026-11-23",
@@ -170,22 +175,38 @@
       },
       {
         "date": "2026-12-07",
+        "active": true,
+        "isToday": false
+      },
+      {
+        "date": "2026-12-08",
         "active": false,
         "isToday": true
       }
     ],
     "latest": {
-      "activityId": "25256793406",
+      "activityId": "25320317818",
       "name": "Wigan Walk",
       "type": "Walking",
-      "relativeDate": "6 days ago",
+      "relativeDate": "Yesterday",
       "distanceMiles": 4.3,
-      "pace": "16'32\"",
-      "duration": "70:38",
-      "avgHr": 108
+      "pace": "16'29\"",
+      "duration": "70:39",
+      "avgHr": 101
     }
   },
   "activities": {
+    "25320317818": {
+      "id": "25320317818",
+      "name": "Wigan Walk",
+      "type": "Walking",
+      "date": "07 Dec 2026",
+      "distanceMiles": 4.28,
+      "pace": "16'29\"",
+      "duration": "70:39",
+      "avgHr": 101,
+      "elevationGainFt": 249
+    },
     "25256793406": {
       "id": "25256793406",
       "name": "Wigan Walk",
@@ -724,18 +745,7 @@
       "duration": "107:37",
       "avgHr": 110,
       "elevationGainFt": 248
-    },
-    "23515146316": {
-      "id": "23515146316",
-      "name": "Wigan Walk",
-      "type": "Walking",
-      "date": "07 Jul 2026",
-      "distanceMiles": 5.08,
-      "pace": "18'00\"",
-      "duration": "91:26",
-      "avgHr": 103,
-      "elevationGainFt": 242
     }
   },
-  "lastSynced": "2026-12-07T10:44:31.313042+00:00"
+  "lastSynced": "2026-12-08T00:57:59.682764+00:00"
 }
