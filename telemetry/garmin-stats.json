@@ -98,6 +98,11 @@
       {
         "date": "2026-12-25",
         "active": false,
+        "isToday": false
+      },
+      {
+        "date": "2026-12-26",
+        "active": false,
         "isToday": true
       }
     ],
@@ -105,7 +110,7 @@
       "activityId": "25005257699",
       "name": "Wigan Run",
       "type": "Running",
-      "relativeDate": "47 days ago",
+      "relativeDate": "48 days ago",
       "distanceMiles": 2.1,
       "pace": "9'05\"",
       "duration": "18:44",
@@ -211,6 +216,11 @@
       {
         "date": "2026-12-25",
         "active": false,
+        "isToday": false
+      },
+      {
+        "date": "2026-12-26",
+        "active": false,
         "isToday": true
       }
     ],
@@ -218,7 +228,7 @@
       "activityId": "25473797365",
       "name": "Wigan Walk",
       "type": "Walking",
-      "relativeDate": "3 days ago",
+      "relativeDate": "4 days ago",
       "distanceMiles": 3.2,
       "pace": "24'48\"",
       "duration": "79:29",
@@ -777,5 +787,5 @@
       "elevationGainFt": 308
     }
   },
-  "lastSynced": "2026-12-25T23:37:53.264132+00:00"
+  "lastSynced": "2026-12-26T03:50:47.503670+00:00"
 }
