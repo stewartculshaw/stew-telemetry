@@ -93,10 +93,10 @@
     }
   },
   "walks": {
-    "streakDays": 1,
-    "weeklyMiles": 0.0,
+    "streakDays": 2,
+    "weeklyMiles": 4.2,
     "weeklyTarget": 20.0,
-    "weeklyPct": 0,
+    "weeklyPct": 21,
     "streakMatrix": [
       {
         "date": "2026-12-14",
@@ -170,22 +170,33 @@
       },
       {
         "date": "2026-12-28",
-        "active": false,
+        "active": true,
         "isToday": true
       }
     ],
     "latest": {
-      "activityId": "25523970985",
+      "activityId": "25534318454",
       "name": "Wigan Walk",
       "type": "Walking",
-      "relativeDate": "Yesterday",
-      "distanceMiles": 4.9,
-      "pace": "23'32\"",
-      "duration": "116:09",
-      "avgHr": 96
+      "relativeDate": "Today",
+      "distanceMiles": 4.2,
+      "pace": "26'38\"",
+      "duration": "112:30",
+      "avgHr": 101
     }
   },
   "activities": {
+    "25534318454": {
+      "id": "25534318454",
+      "name": "Wigan Walk",
+      "type": "Walking",
+      "date": "28 Dec 2026",
+      "distanceMiles": 4.22,
+      "pace": "26'38\"",
+      "duration": "112:30",
+      "avgHr": 101,
+      "elevationGainFt": 463
+    },
     "25523970985": {
       "id": "25523970985",
       "name": "Wigan Walk",
@@ -724,18 +735,7 @@
       "duration": "28:59",
       "avgHr": 147,
       "elevationGainFt": 182
-    },
-    "23705012602": {
-      "id": "23705012602",
-      "name": "Wigan Walk",
-      "type": "Walking",
-      "date": "23 Jul 2026",
-      "distanceMiles": 3.53,
-      "pace": "20'40\"",
-      "duration": "73:01",
-      "avgHr": 100,
-      "elevationGainFt": 204
     }
   },
-  "lastSynced": "2026-12-28T09:01:05.542739+00:00"
+  "lastSynced": "2026-12-28T20:27:57.793342+00:00"
 }
